@@ -1,0 +1,32 @@
+{
+  "rewrites": [
+    {
+      "source": "/login",
+      "destination": "https://om4r-console.vercel.app/login"
+    },
+    {
+      "source": "/setup",
+      "destination": "https://om4r-console.vercel.app/setup"
+    },
+    {
+      "source": "/forgot-password",
+      "destination": "https://om4r-console.vercel.app/forgot-password"
+    },
+    {
+      "source": "/dashboard/:path*",
+      "destination": "https://om4r-console.vercel.app/dashboard/:path*"
+    },
+    {
+      "source": "/admindashboard/:path*",
+      "destination": "https://om4r-console.vercel.app/admindashboard/:path*"
+    },
+    {
+      "source": "/console-assets/:path*",
+      "destination": "https://om4r-console.vercel.app/console-assets/:path*"
+    },
+    {
+      "source": "/console-api/:path*",
+      "destination": "https://om4r-console.vercel.app/console-api/:path*"
+    }
+  ]
+}
