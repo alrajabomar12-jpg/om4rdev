@@ -1,6 +1,14 @@
 {
   "rewrites": [
     {
+      "source": "/dashboard",
+      "destination": "https://om4r-console.vercel.app/dashboard"
+    },
+    {
+      "source": "/admindashboard",
+      "destination": "https://om4r-console.vercel.app/admindashboard"
+    },
+    {
       "source": "/login",
       "destination": "https://om4r-console.vercel.app/login"
     },
