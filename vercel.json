@@ -1,5 +1,6 @@
 {
   "rewrites": [
+    {"source":"/mydashboard","destination":"https://om4r-dashboard.vercel.app/mydashboard"},{"source":"/mydashboard/:path*","destination":"https://om4r-dashboard.vercel.app/mydashboard/:path*"},
     {
       "source": "/dashboard",
       "destination": "https://om4r-console.vercel.app/dashboard"
